@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to The Sitric - a sleek, minimalist bakery and cafe in Sector 102, Gurgaon. Explore our handcrafted coffee brews, fresh pastries, signature Jeera Cookies, and cozy warm ambiance. Book a table or order online.">
+    <title>The Sitric | Premium Bakery & Cafe - Sector 102, Gurgaon</title>
+    <!-- Font Awesome for sleek modern icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="site-header">
+        <div class="nav-container">
+            <a href="#home" class="logo-link" id="nav-logo-link">
+                <img src="assets/images/logo.jpg" alt="The Sitric Logo" class="logo-img" id="nav-logo-img">
+                <span class="logo-text" id="nav-logo-text">The <span>Sitric</span></span>
+            </a>
+            
+            <nav id="main-navigation">
+                <ul id="nav-links-list">
+                    <li><a href="#home" class="active" id="link-home">Home</a></li>
+                    <li><a href="#story" id="link-story">Our Story</a></li>
+                    <li><a href="#bakery-case" id="link-cabinet">Bakery Case</a></li>
+                    <li><a href="#menu" id="link-menu">Cafe Menu</a></li>
+                    <li><a href="#reservations" class="nav-cta" id="link-reservations">Book Table</a></li>
+                </ul>
+            </nav>
+
+            <div class="menu-toggle" id="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-badge" id="hero-badge-text">Sector 102, Gurgaon</span>
+                    <h1 class="hero-title" id="hero-main-title">Crafted with Care,<br><span>Baked with Love</span></h1>
+                    <p class="hero-desc" id="hero-description">
+                        Step into a warm sanctuary of rich roasted espresso aromas, flaky golden bakes, and our signature packages. Experience Gurgaon's cozy, minimalist bakery cafe.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#menu" class="btn btn-primary" id="btn-hero-menu"><i class="fas fa-mug-hot"></i> Explore Menu</a>
+                        <a href="#reservations" class="btn btn-secondary btn-banner-book" id="btn-hero-book"><i class="fas fa-calendar-alt"></i> Reserve Table</a>
+                    </div>
+                </div>
+
+                <div class="hero-card-container">
+                    <!-- Featured Product Card: Jeera Cookies -->
+                    <div class="featured-cookie-card" id="featured-product-card">
+                        <span class="featured-tag">House Signature</span>
+                        <img src="assets/images/cookies_jar.png" alt="Jeera Cookies Jar" class="featured-img" id="featured-card-img">
+                        <h3 class="featured-title">Jeera Cookies</h3>
+                        <p class="featured-desc">Flour, pure butter, rich khoya, milk, and fresh roasted cumin seeds. Baked fresh daily.</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px;">
+                            <span class="featured-price">Rs 200 <span style="font-size: 0.8rem; color: rgba(253,251,247,0.6); font-weight: 500;">/ 250gm</span></span>
+                            <button class="btn btn-primary" onclick="addToCart('cab-1')" style="padding: 8px 18px; font-size: 0.8rem; border-radius: var(--radius-sm);" id="btn-add-featured">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator" id="scroll-prompt">
+                <span>Scroll Down</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- About / Our Story Section -->
+        <section id="story" class="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-images">
+                        <div class="about-img-frame" id="about-img-container">
+                            <img src="assets/images/cookies_jar.png" alt="Handcrafted Cookies Jar" class="about-main-img" id="about-display-img">
+                            <div class="about-img-badge">
+                                <span>100%</span> Natural
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-text">
+                        <span class="hero-badge">Craftsmanship</span>
+                        <h3>Baking Since Day One with Heart</h3>
+                        <p>
+                            At The Sitric, we believe that bakery and coffee are not just refreshments, but experiences. From the sleek minimalist packaging embossed with our logo, to the cozy interiors, every detail is crafted to make you feel at home.
+                        </p>
+                        <p>
+                            We source only the finest wheat, local farm butter, and premium grade espresso beans. Our bakers wake up before dawn to ensure that when our doors open in Sector 102, you are welcomed by the scent of fresh oven-baked bliss.
+                        </p>
+
+                        <div class="about-info-badge">
+                            <p>"Crafted with care, baked with love."</p>
+                        </div>
+
+                        <div class="about-features">
+                            <div class="about-feature-item">
+                                <div class="about-feature-icon"><i class="fas fa-bread-slice"></i></div>
+                                <div class="about-feature-text">
+                                    <h4>Baked Daily</h4>
+                                    <p>Our shelves are loaded with fresh artisan pastries every single morning.</p>
+                                </div>
+                            </div>
+                            <div class="about-feature-item">
+                                <div class="about-feature-icon"><i class="fas fa-coffee"></i></div>
+                                <div class="about-feature-text">
+                                    <h4>Premium Brews</h4>
+                                    <p>Select single origin beans manually brewed by passionate baristas.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Bakery Case Section -->
+        <section id="bakery-case" class="cabinet-section">
+            <div class="container">
+                <div class="cabinet-intro">
+                    <span class="hero-badge">Peek Inside</span>
+                    <h2>Our Bakery Display Case</h2>
+                    <p>Peek through the glass of our cabinet! Select any item on our display shelves to view its ingredients, details, and add it to your order.</p>
+                </div>
+
+                <div class="cabinet-container">
+                    <!-- Cabinet Display Glass Visual -->
+                    <div class="cabinet-visual" id="interactive-cabinet-box">
+                        <div class="cabinet-header">The Sitric Display Cabinet</div>
+                        <img src="assets/images/display_case.png" alt="Bakery Glass Display Case" class="cabinet-display-img">
+                        
+                        <!-- Shelves hotspots container -->
+                        <div class="cabinet-shelves-overlay">
+                            <!-- Shelf 1 (Top) -->
+                            <div class="cabinet-shelf">
+                                <div class="shelf-hotspot active" data-item-id="cab-2" title="Paneer Tikka Sandwich">1</div>
+                                <div class="shelf-hotspot" data-item-id="cab-3" title="Butter Croissant">2</div>
+                            </div>
+                            <!-- Shelf 2 -->
+                            <div class="cabinet-shelf">
+                                <div class="shelf-hotspot" data-item-id="cab-4" title="Walnut Brownie">3</div>
+                                <div class="shelf-hotspot" data-item-id="cab-5" title="Double Chocolate Brownie">4</div>
+                            </div>
+                            <!-- Shelf 3 -->
+                            <div class="cabinet-shelf">
+                                <div class="shelf-hotspot" data-item-id="cab-6" title="Tiramisu">5</div>
+                                <div class="shelf-hotspot" data-item-id="cab-10" title="Biscoff Cheesecake">6</div>
+                                <div class="shelf-hotspot" data-item-id="cab-11" title="Blueberry Cheesecake">7</div>
+                            </div>
+                            <!-- Shelf 4 (Bottom) -->
+                            <div class="cabinet-shelf">
+                                <div class="shelf-hotspot" data-item-id="cab-12" title="Mango Pudding">8</div>
+                                <div class="shelf-hotspot" data-item-id="cab-13" title="Mango/Pecan Dessert">9</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Detail Panel (Updated via JS) -->
+                    <div class="cabinet-info-panel">
+                        <h3 class="cabinet-info-title">Interactive Showcase</h3>
+                        <p class="cabinet-info-desc">Click any of the glowing numbers on the cabinet shelves to examine our fresh bakes, pastries, and treats.</p>
+                        
+                        <div class="cabinet-item-detail" id="cabinet-item-card">
+                            <!-- JS will load details here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabbed Menu Catalog Section -->
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <h2 class="section-title">The Sitric Menu</h2>
+                <p class="section-subtitle">Browse through our menu categories containing our signature roasts, handcrafted teas, cold drinks, and milkshakes.</p>
+
+                <!-- Category Tab Selector -->
+                <div class="menu-tabs" id="menu-category-tabs">
+                    <div class="menu-tab-btn active" data-category="signature">Signature Espresso</div>
+                    <div class="menu-tab-btn" data-category="brews">Handcrafted Brews & Teas</div>
+                    <div class="menu-tab-btn" data-category="iced">Iced & Brewed</div>
+                    <div class="menu-tab-btn" data-category="frappucino">Frappucinos</div>
+                    <div class="menu-tab-btn" data-category="shakes">Milkshakes</div>
+                    <div class="menu-tab-btn" data-category="reboot">Refresh & Reboot</div>
+                </div>
+
+                <!-- Catalog Grid -->
+                <div class="menu-grid" id="menu-cards-grid">
+                    <!-- Rendered dynamically via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Table Reservation Section -->
+        <section id="reservations" class="reservation-section">
+            <div class="container">
+                <div class="reservation-box">
+                    <h2 class="section-title">Book a Cozy Table</h2>
+                    <p>Escape to our warm corner in Sector 102. Planning a workspace session, a cozy coffee date, or a sweet treat celebration? Reserve your spot in advance.</p>
+                    
+                    <form id="bookingForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="resName" class="form-label">Name</label>
+                                <input type="text" id="resName" class="form-control" placeholder="Your Full Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="resPhone" class="form-label">Phone Number</label>
+                                <input type="tel" id="resPhone" class="form-control" placeholder="Your Phone Number" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="resDate" class="form-label">Date</label>
+                                <input type="date" id="resDate" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="resTime" class="form-label">Preferred Time</label>
+                                <select id="resTime" class="form-control" required>
+                                    <option value="" disabled selected>Select Time Slot</option>
+                                    <option value="08:00 AM">08:00 AM - Breakfast</option>
+                                    <option value="10:00 AM">10:00 AM - Morning Coffee</option>
+                                    <option value="12:00 PM">12:00 PM - Brunch</option>
+                                    <option value="02:00 PM">02:00 PM - Afternoon Tea</option>
+                                    <option value="04:00 PM">04:00 PM - High Tea</option>
+                                    <option value="06:00 PM">06:00 PM - Evening Cozy</option>
+                                    <option value="08:00 PM">08:00 PM - Late Dessert</option>
+                                    <option value="10:00 PM">10:00 PM - Nightcap</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="resGuests" class="form-label">Number of Guests</label>
+                            <select id="resGuests" class="form-control" required>
+                                <option value="1 Guest">1 Guest (Solo Study)</option>
+                                <option value="2 Guests" selected>2 Guests (Coffee Date)</option>
+                                <option value="3 Guests">3 Guests</option>
+                                <option value="4 Guests">4 Guests</option>
+                                <option value="5-6 Guests">5 to 6 Guests (Family Treat)</option>
+                                <option value="7+ Guests">7+ Guests (Private Lounge)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.05rem; padding: 16px 0; margin-top: 15px;" id="btn-submit-booking">
+                            <i class="fas fa-check-circle"></i> Confirm Reservation
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="site-footer">
+        <div class="container" style="padding: 0 0 60px 0;">
+            <div class="footer-grid">
+                
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <span class="logo-text" id="footer-logo-text">The <span>Sitric</span></span>
+                    </div>
+                    <p>
+                        A sleek, minimalist bakery and cafe with locations in Sector 102, Gurgaon. We combine artisanal baking crafts with gourmet coffee to create cozy, heartwarming moments.
+                    </p>
+                    <div class="footer-socials" id="social-media-links">
+                        <a href="https://facebook.com" class="social-icon" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" class="social-icon" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com" class="social-icon" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-hours">
+                    <h3>Opening Hours</h3>
+                    <ul id="hours-list">
+                        <li><span>Monday - Friday</span> <span>08:00 AM - 11:00 PM</span></li>
+                        <li><span>Saturday</span> <span>08:00 AM - 11:30 PM</span></li>
+                        <li><span>Sunday</span> <span>08:00 AM - 11:30 PM</span></li>
+                        <li style="border-bottom: none;"><span style="color: var(--accent-gold); font-weight: 700;">Dine-in / Takeaway / Delivery</span></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Visit The Sitric</h3>
+                    <ul id="contact-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Sector 102</strong><br>
+                                Conscient One Mall, Sector 102, Dwarka Expressway, Gurgaon, Haryana 122006
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <div>+91 98765 43210</div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>hello@thesitric.com</div>
+                        </li>
+                        <li>
+                            <i class="fas fa-directions"></i>
+                            <a href="https://www.google.com/maps/place/The+Sitric/@28.4720016,76.9628995,17z" target="_blank" style="color: var(--accent-gold); font-weight: 700;" id="link-maps-directions">
+                                Get Directions on Google Maps <i class="fas fa-external-link-alt" style="font-size: 0.8rem;"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container" style="padding: 0;">
+                <p>&copy; 2026 The Sitric. All Rights Reserved. Crafted with care, baked with love.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Floating Drawer Button -->
+    <div class="cart-floating-btn" id="floating-cart-trigger">
+        <i class="fas fa-shopping-basket"></i>
+        <span class="cart-count">0</span>
+    </div>
+
+    <!-- Sliding Cart Drawer Overlay -->
+    <div class="cart-drawer-overlay" id="cart-overlay-bg">
+        <div class="cart-drawer" id="cart-drawer-box">
+            <div class="cart-header">
+                <h3>Your Basket</h3>
+                <div class="cart-close-btn" id="btn-close-cart"><i class="fas fa-times"></i></div>
+            </div>
+            
+            <!-- Items Container (JS updates) -->
+            <div class="cart-items-container" id="drawer-items-list">
+                <!-- Items list loaded dynamically -->
+            </div>
+
+            <!-- Totals Footer -->
+            <div class="cart-footer">
+                <div class="cart-summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">Rs 0</span>
+                </div>
+                <div class="cart-summary-row">
+                    <span>GST (5%)</span>
+                    <span id="cart-taxes">Rs 0</span>
+                </div>
+                <div class="cart-summary-row total">
+                    <span>Grand Total</span>
+                    <span id="cart-total">Rs 0</span>
+                </div>
+                <button class="btn btn-primary checkout-btn" id="btn-drawer-checkout">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ORDER CHECKOUT MODAL -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="modal-box">
+            <div class="modal-close" id="btn-close-checkout-modal"><i class="fas fa-times"></i></div>
+            <h3 class="modal-title">Complete Your Order</h3>
+            <p class="modal-subtitle">We will prepare your bakes fresh for pick up or local delivery in Sector 102.</p>
+            
+            <form id="checkoutForm">
+                <div class="form-group">
+                    <label for="orderName" class="form-label">Full Name</label>
+                    <input type="text" id="orderName" class="form-control" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="orderPhone" class="form-label">Phone Number</label>
+                    <input type="tel" id="orderPhone" class="form-control" placeholder="Your Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <label for="orderType" class="form-label">Order Type</label>
+                    <select id="orderType" class="form-control" required>
+                        <option value="Dine-in">Dine-in at Sector 102 Cafe</option>
+                        <option value="Takeaway" selected>Self-Pickup (Takeaway)</option>
+                        <option value="Delivery">Home Delivery (Dwarka Expressway)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="orderLocation" class="form-label">Delivery Address / Notes</label>
+                    <textarea id="orderLocation" class="form-control" rows="3" placeholder="Enter delivery address or special preparation instructions..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.05rem; padding: 15px 0; margin-top: 10px;" id="btn-submit-order">
+                    Place Order (Pay on Delivery/Pickup)
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- SUCCESS NOTIFICATION MODAL -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-box" style="max-width: 450px;">
+            <div class="modal-close" id="btn-close-success-modal"><i class="fas fa-times"></i></div>
+            <div class="success-view">
+                <div class="success-icon"><i class="fas fa-circle-check"></i></div>
+                <h3 class="modal-title">Order Placed!</h3>
+                <p class="success-desc" style="color: var(--text-muted); font-size: 0.95rem; margin: 15px 0;"></p>
+                <p style="font-size: 0.8rem; text-transform: uppercase; color: var(--primary-light); font-weight: 700; margin-bottom: 5px;">Your Confirmation Code</p>
+                <div class="success-code">SIT8492</div>
+                <button class="btn btn-primary" onclick="closeAllModals()" style="width: 100%; border-radius: var(--radius-md);" id="btn-success-close">Wonderful</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+</body>
+</html>
